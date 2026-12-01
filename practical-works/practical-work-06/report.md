@@ -45,7 +45,7 @@
 
 ---
 
-## 3. Проверка требований СР4
+## 3. Проверка [требований СР4](https://github.com/justaise/team_vibecoders_project/tree/main/practical-works/practical-work-05/assets)
 
 | № | Требование | Приоритет | Как выполняется в прототипе | Результат |
 |---|---|---|---|---|
