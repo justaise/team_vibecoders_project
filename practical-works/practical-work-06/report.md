@@ -9,7 +9,8 @@
 ---
 
 **Проект:** сервис подбора подарков. 
-**Материалы:** эскиз СР5 - [src/sketch.pdf](src/sketch.pdf) ; прототип - [src/site.html](src/site.html)
+**Материалы:** эскиз СР5 - [src/sketch.pdf](src/sketch.pdf) ; 
+               прототип - [Cайт](https://justaise.github.io/team_vibecoders_project/practical-work-06/src/site.html)
 
 ---
 
