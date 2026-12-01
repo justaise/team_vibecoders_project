@@ -32,16 +32,16 @@
 
 | Экран эскиза | Скриншот |
 |---|---|
-| 1. Главная | 'assets/1-home.png' |
-| 2. Подбор (анкета) | 'assets/2-quiz.png' |
-| 3. Результаты подбора | 'assets/3-results.png' |
-| 4. Каталог и подборки | 'assets/4-catalog.png' |
-| 5. Карточка подарка | 'assets/5-gift.png' |
-| 6. Избранное и вишлист | 'assets/6-favorites.png' |
-| 7. Сравнение подарков | 'assets/7-compare.png' |
-| 8. Календарь и напоминания | 'assets/8-calendar.png' |
-| 9. Вход / регистрация | 'assets/9-auth.png' |
-| 10. Личный кабинет | 'assets/10-account.png' |
+| 1. Главная | assets/1-home.png |
+| 2. Подбор (анкета) | assets/2-quiz.png |
+| 3. Результаты подбора | assets/3-results.png |
+| 4. Каталог и подборки | assets/4-catalog.png |
+| 5. Карточка подарка | assets/5-gift.png |
+| 6. Избранное и вишлист | assets/6-favorites.png |
+| 7. Сравнение подарков | assets/7-compare.png |
+| 8. Календарь и напоминания | assets/8-calendar.png |
+| 9. Вход / регистрация | assets/9-auth.png |
+| 10. Личный кабинет | assets/10-account.png |
 
 ---
 
