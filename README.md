@@ -9,7 +9,7 @@
 **«Подарок»** помогает быстро выбрать подарок с учётом получателя, повода и бюджета: анкета, каталог, подборки, сравнение, избранное, календарь праздников и профили получателей. Результат проекта: рабочий прототип сайта, 16 реализованных функциональных требований, оценка пользователей 4,5 из 5.
 
 - [Прототип после доработки](https://justaise.github.io/team_vibecoders_project/practical-works/practical-work-07/src/newsite.html)
-- [Итоговая презентация](practical-works/practical-work-08/assets/final-presentation.pptx)
+- [Итоговая презентация](practical-works/practical-work-08/assets/final-presentation.pdf)
 
 ## Состав команды
 
