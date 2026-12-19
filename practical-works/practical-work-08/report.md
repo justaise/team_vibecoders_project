@@ -13,7 +13,7 @@
 
 ## 1. Итоговая презентация
 
-- Файл презентации (15 слайдов): [assets/final-presentation.pptx](assets/final-presentation.pdf)
+- Файл презентации (15 слайдов): [assets/final-presentation.pdf](assets/final-presentation.pdf)
 - Прототип после доработки (СР7): [newsite.html](https://justaise.github.io/team_vibecoders_project/practical-works/practical-work-07/src/newsite.html)
 
 Структура презентации:
